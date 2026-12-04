@@ -21,10 +21,10 @@ window.__ModuleLoader__.load({
 
     /** English fallbacks; `t` from the locale service overrides each when present. */
     const FALLBACK = {
-      chip: 'AEGIS',
-      chipOpen: 'AEGIS',
-      chipHint: 'Aegis guard status',
-      title: 'Aegis guard',
+      chip: 'AEGIS 守门',
+      chipOpen: 'AEGIS 守门',
+      chipHint: 'Aegis 守门 status',
+      title: 'Aegis 守门',
       toggle: 'Toggle',
       snapshot: 'Checkpoint',
       refresh: 'Refresh',

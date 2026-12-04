@@ -4,7 +4,7 @@
     "description": "给智能体的工具调用加治理：高风险拦截、循环熔断、每轮改动审计、检查点与上下文构成。一个输入栏面板，没有独立页面。",
     "detail": "docs/DETAIL.zh.md"
   },
-  "chip": "AEGIS",
+  "chip": "AEGIS 守门",
   "chipHint": "Aegis 守门状态",
   "title": "Aegis 守门",
   "toggle": "切换",

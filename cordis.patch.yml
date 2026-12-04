@@ -1,19 +1,19 @@
 # dsh-aegis bundle layer: one row, addressed as `aegis` by the profile patch.
 #
-# Every switch is a plugin config field so a profile override survives upgrades:
-# a later patch entry `- id: aegis` with its own `config` replaces this whole
-# block, and the plugin validates whatever it receives.
+# The row carries no `config` block on purpose. Hot-mounting (dsh-market) only
+# replays plain insert rows, so a config block here would force a full app
+# restart on every enable. Every switch already has the same defaults in
+# `lib/guardrail.js` (enabled, all modules on, breaker off, gate in audit mode,
+# auto-audit off), so this row and the explicit defaults behave identically.
+#
+# To override a switch, add a profile patch entry with the same id and your own
+# `config`; the profile layer replaces this row wholesale and the plugin
+# validates whatever it receives:
+#
+#   - id: aegis
+#     name: dsh-aegis
+#     config:
+#       gate: { mode: enforce }
 - insert:
     - id: aegis
-      name: 'dsh-aegis'
-      config:
-        enabled: true
-        modules:
-          guard: true
-          checkpoint: true
-          contextLens: true
-          evalBench: true
-        gate:
-          mode: audit
-        breaker:
-          mode: off
+      name: dsh-aegis

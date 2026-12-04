@@ -1,6 +1,6 @@
 {
   "name": "dsh-aegis",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Governance for agent tool calls in DeepSeek Harness: high-risk action gate, loop breaker, per-turn git diff audit, permission/config baseline, session checkpoints, context composition estimate and an opt-in comparison bench. One composer-dock panel, no page, no HTTP surface, local-first.",
   "type": "module",
   "main": "./index.js",

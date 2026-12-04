@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Aegis Guard">
+  <rect width="36" height="36" rx="9" fill="#2563eb"/>
+  <path d="M18 6.2l8.2 2.7v7.3c0 5.3-3.5 9.5-8.2 11.2-4.7-1.7-8.2-5.9-8.2-11.2V8.9L18 6.2z"
+        fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M13.6 17.8l3.2 3.2 5.7-6.2" fill="none" stroke="#ffffff" stroke-width="2.1"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

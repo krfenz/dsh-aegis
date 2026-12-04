@@ -1,0 +1,19 @@
+# dsh-aegis bundle layer: one row, addressed as `aegis` by the profile patch.
+#
+# Every switch is a plugin config field so a profile override survives upgrades:
+# a later patch entry `- id: aegis` with its own `config` replaces this whole
+# block, and the plugin validates whatever it receives.
+- insert:
+    - id: aegis
+      name: 'dsh-aegis'
+      config:
+        enabled: true
+        modules:
+          guard: true
+          checkpoint: true
+          contextLens: true
+          evalBench: true
+        gate:
+          mode: audit
+        breaker:
+          mode: off

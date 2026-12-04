@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-label="Aegis panel schematic">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .frame { fill: none; stroke: #d8dbe2; stroke-width: 1.5; }
+      .card { fill: #ffffff; stroke: #d8dbe2; stroke-width: 1.5; }
+      .chip { fill: #eef2ff; stroke: #2563eb; stroke-width: 1.5; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #3f4653; }
+      .label { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #6b7280; }
+      .title { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #111827; font-weight: 600; }
+      .btn { fill: #ffffff; stroke: #d8dbe2; stroke-width: 1.5; }
+      .ok { fill: #16a34a; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="720" height="320" rx="16"/>
+  <text class="label" x="24" y="34" font-size="13">Aegis panel schematic (dock row + inline popover)</text>
+
+  <!-- composer card -->
+  <rect class="card" x="24" y="64" width="672" height="232" rx="14"/>
+  <text class="label" x="48" y="98" font-size="13">composer</text>
+  <rect class="frame" x="48" y="112" width="624" height="64" rx="10"/>
+  <text class="mono" x="64" y="150" font-size="13">Ask anything…</text>
+
+  <!-- dock row -->
+  <text class="label" x="48" y="204" font-size="13">dock row</text>
+  <rect class="chip" x="48" y="214" width="74" height="24" rx="12"/>
+  <text class="mono" x="64" y="230" font-size="11" letter-spacing="1">AEGIS</text>
+
+  <!-- inline panel above chip -->
+  <rect class="card" x="140" y="86" width="300" height="152" rx="10"/>
+  <text class="title" x="156" y="110" font-size="12">AEGIS · STATUS</text>
+  <text class="mono" x="156" y="130" font-size="11">active · modules guard, checkpoint</text>
+  <text class="mono" x="156" y="148" font-size="11">gate: mode=audit deny=3 patterns=7</text>
+  <text class="mono" x="156" y="166" font-size="11">breaker: mode=off failures&gt;=4</text>
+  <rect class="btn" x="156" y="182" width="66" height="22" rx="5"/>
+  <text class="mono" x="166" y="197" font-size="10">Toggle</text>
+  <rect class="btn" x="230" y="182" width="86" height="22" rx="5"/>
+  <text class="mono" x="240" y="197" font-size="10">Checkpoint</text>
+  <rect class="btn" x="324" y="182" width="70" height="22" rx="5"/>
+  <text class="mono" x="334" y="197" font-size="10">Refresh</text>
+  <text class="label" x="156" y="224" font-size="10">Read-only report · gates live in the tool pipeline</text>
+
+  <!-- chips on the right of the dock row, host-owned -->
+  <text class="label" x="360" y="230" font-size="11">◐ ContextMeter (host)</text>
+  <circle class="ok" cx="668" cy="226" r="4"/>
+  <text class="label" x="600" y="230" font-size="11">activity (host)</text>
+  <line x1="118" y1="238" x2="140" y2="238" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text class="label" x="118" y="256" font-size="10">chip toggles the panel</text>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Aegis Guard",
+    "description": "Governance for agent tool calls: a high-risk gate, a loop breaker, per-turn diff audits, checkpoints and a context breakdown. One dock panel, no page.",
+    "detail": "docs/DETAIL.md"
+  },
+  "chip": "AEGIS",
+  "chipHint": "Aegis guard status",
+  "title": "Aegis guard",
+  "toggle": "Toggle",
+  "snapshot": "Checkpoint",
+  "refresh": "Refresh",
+  "close": "Close",
+  "empty": "No status yet.",
+  "busy": "Working…",
+  "unknownCommand": "The command returned no result.",
+  "hint": "Read-only report · gates live in the tool pipeline",
+  "flashToggle": "toggled",
+  "flashSnapshot": "checkpoint",
+  "flashRefresh": "refreshed"
+}

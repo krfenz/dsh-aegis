@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Aegis 守门",
+    "description": "给智能体的工具调用加治理：高风险拦截、循环熔断、每轮改动审计、检查点与上下文构成。一个输入栏面板，没有独立页面。",
+    "detail": "docs/DETAIL.zh.md"
+  },
+  "chip": "AEGIS",
+  "chipHint": "Aegis 守门状态",
+  "title": "Aegis 守门",
+  "toggle": "切换",
+  "snapshot": "检查点",
+  "refresh": "刷新",
+  "close": "关闭",
+  "empty": "还没有状态。",
+  "busy": "处理中…",
+  "unknownCommand": "命令没有返回结果。",
+  "hint": "只读报告 · 拦截发生在工具流水线内",
+  "flashToggle": "已切换",
+  "flashSnapshot": "已建检查点",
+  "flashRefresh": "已刷新"
+}

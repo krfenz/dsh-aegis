@@ -1,0 +1,60 @@
+{
+  "name": "dsh-aegis",
+  "version": "1.2.0",
+  "description": "Governance for agent tool calls in DeepSeek Harness: high-risk action gate, loop breaker, per-turn git diff audit, permission/config baseline, session checkpoints, context composition estimate and an opt-in comparison bench. One composer-dock panel, no page, no HTTP surface, local-first.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale",
+    "docs",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent",
+    "guardrail",
+    "audit",
+    "mcp",
+    "safety"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krfenz/dsh-aegis.git"
+  },
+  "homepage": "https://github.com/krfenz/dsh-aegis#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

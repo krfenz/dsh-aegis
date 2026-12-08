@@ -38,7 +38,13 @@
 plugin_manager install_bundle  target=dsh-aegis
 ```
 
-**GitHub 固定提交**（还没发 npm 时）：
+**npm**（已发布 1.2.2）：
+
+```text
+plugin_manager install_bundle  target=dsh-aegis
+```
+
+**GitHub 固定提交**（市场 pin 或想锁版本时）：
 
 ```text
 plugin_manager install_bundle  target=github:krfenz/dsh-aegis#<40 位 commit SHA>
@@ -47,7 +53,7 @@ plugin_manager install_bundle  target=github:krfenz/dsh-aegis#<40 位 commit SHA
 **本地目录**（开发用，link 安装，不改依赖树）：
 
 ```text
-plugin_manager install_bundle  target=G:\aiIT\dshpluginmake\dsh-aegis
+plugin_manager install_bundle  target=G:\aiIT\dshpluginmake\plugins\governance\dsh-aegis
 ```
 
 安装后 profile 里多一行 `include:aegis`，刷新页面即可在输入框上方 dock 看到 `AEGIS` 胶囊。

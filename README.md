@@ -193,3 +193,5 @@ and `aegis_bench` compares model variants locally. Snapshots live under
 ## License
 
 MIT
+
+更多插件 / More by krfenz: <https://krfenz.github.io/dsh-plugin-showcase/>

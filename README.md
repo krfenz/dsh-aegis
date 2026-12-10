@@ -1,4 +1,4 @@
-![Aegis 面板示意图](docs/preview.svg)
+<p align="center"><img src="docs/hero.gif" alt="Aegis 守门：dock 胶囊展开面板，拦截危险命令" width="760"></p>
 
 # dsh-aegis · Aegis 守门
 

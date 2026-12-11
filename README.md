@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/hero.gif" alt="Aegis 守门：dock 胶囊展开面板，拦截危险命令" width="760"></p>
+![Aegis 守门：dock 胶囊展开面板，拦截危险命令、断掉循环、每轮看 diff](docs/hero.gif)
 
 # dsh-aegis · Aegis 守门
 
